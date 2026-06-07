@@ -1,0 +1,12 @@
+[project]
+name = "mcp-add-mul"
+version = "0.1.0"
+description = "Fast MCP server for Addition and Multiplication operations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=0.1.0",
+]
+
+[project.scripts]
+mcp-add-mul = "mcp_add_mul.main:main"
